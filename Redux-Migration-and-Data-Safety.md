@@ -40,7 +40,7 @@ The startup sequence is:
 6. Start the persistence coordinator.
 7. Render the normal app.
 
-## Legacy data and quarantine
+## Legacy data 
 
 We found two production storage families:
 - the older 6-key shape
